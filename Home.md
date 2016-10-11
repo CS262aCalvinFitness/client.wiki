@@ -1,1 +1,1 @@
-[User Interface](https://github.com/CS262aCalvinFitness/client/blob/master/materials/UI_InterfaceDesign2.0.docx)
+[User Interface](https://github.com/CS262aCalvinFitness/client/blob/master/materials)
