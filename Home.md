@@ -1,4 +1,4 @@
-[UML Class Diagram]
+[UML Class Diagram](https://github.com/CS262aCalvinFitness/client/blob/master/materials/domain_model.png)
 
 [User Interface](https://github.com/CS262aCalvinFitness/client/blob/master/materials)
 
