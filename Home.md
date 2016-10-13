@@ -1,5 +1,5 @@
 [UML Class Diagram](https://github.com/CS262aCalvinFitness/client/blob/master/materials/domain_model.PNG)
 
-[User Interface](https://github.com/CS262aCalvinFitness/client/blob/master/materials)
+[User Interface](https://github.com/CS262aCalvinFitness/client/blob/master/materials/UI_Model.png)
 
 [Non-Functional Requirements](https://github.com/CS262aCalvinFitness/client/blob/master/materials/non_functional_requirements.txt)
