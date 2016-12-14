@@ -1,8 +1,8 @@
-[Domain Model](https://github.com/CS262aCalvinFitness/client/blob/master/materials/domain_model.PNG)
+[Domain Model](https://github.com/CS262aCalvinFitness/materials/blob/master/domain_model.PNG)
 
-[User Interface](https://github.com/CS262aCalvinFitness/client/blob/master/materials/UI_Model.png)
+[User Interface](https://github.com/CS262aCalvinFitness/materials/blob/master/UI_Model.png)
 
-[Non-Functional Requirements](https://github.com/CS262aCalvinFitness/client/blob/master/materials/non_functional_requirements.txt)
+[Non-Functional Requirements](https://github.com/CS262aCalvinFitness/materials/blob/master/non_functional_requirements.txt)
 
 [Usability Test](https://github.com/CS262aCalvinFitness/materials/blob/master/Usability Test.docx)
 
