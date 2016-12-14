@@ -5,3 +5,5 @@
 [Non-Functional Requirements](https://github.com/CS262aCalvinFitness/client/blob/master/materials/non_functional_requirements.txt)
 
 [Usability Test](https://github.com/CS262aCalvinFitness/materials/blob/master/Usability Test.docx)
+
+[Usability Test Summary](https://github.com/CS262aCalvinFitness/materials/blob/master/User Test Summary.txt)
