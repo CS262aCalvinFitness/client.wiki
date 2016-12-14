@@ -4,7 +4,7 @@
 
 [Non-Functional Requirements](https://github.com/CS262aCalvinFitness/materials/blob/master/non_functional_requirements.txt)
 
-[Database Schema](https://github.com/CS262aCalvinFitness/server/src/database/calvinfitness.sql)
+[Database Schema](https://github.com/CS262aCalvinFitness/server/blob/src/database/calvinfitness.sql)
 
 [Usability Test](https://github.com/CS262aCalvinFitness/materials/blob/master/Usability Test.docx)
 
