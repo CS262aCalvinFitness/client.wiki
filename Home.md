@@ -7,3 +7,5 @@
 [Usability Test](https://github.com/CS262aCalvinFitness/materials/blob/master/Usability Test.docx)
 
 [Usability Test Summary](https://github.com/CS262aCalvinFitness/materials/blob/master/user test summary.txt)
+
+[Deployment Diagram](https://github.com/CS262aCalvinFitness/materials/blob/master/deploymentDiagram.pdf)
